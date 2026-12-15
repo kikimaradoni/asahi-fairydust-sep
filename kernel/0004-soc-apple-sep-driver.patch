@@ -32550,7 +32550,7 @@ diff --git a/drivers/soc/apple/sep.rs b/drivers/soc/apple/sep.rs
 +// partition link exists, which the xART store needs at probe, and only after
 +// the owner has enabled it (or chosen read-only) for this Mac.
 +const OF_TABLE: kernel::device_id::IdArray<of::DeviceId, (), 1> =
-+    kernel::device_id::IdArray::new([(of::DeviceId::new(c"apple,sep"), ())]);
++    kernel::device_id::IdArray::new([(of::DeviceId::new(c"apple,sep"), &())]);
 +
 +impl platform::Driver for SepDriver {
 +    type IdInfo = ();
